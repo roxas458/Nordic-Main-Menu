@@ -1,0 +1,2 @@
+Nordic Main Menu 0.1.0 — experimental texture replacer for OpenMW 0.51.
+Add the root folder as a data directory in openmw.cfg, then add its ru or en subfolder as another data directory after it. Use absolute paths in data="..." entries. No ESP required. If a menu_background.bik is present, OpenMW uses it instead of the static background; disable the mod providing that video. Buttons retain native placement and behavior. Language is selected manually. Original music unchanged. Not tested in game. Remove both data entries to uninstall.

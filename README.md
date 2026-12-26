@@ -35,3 +35,7 @@ Remove only the two data entries added for this mod.
 ## Validation
 
 All 43 DDS textures in the original package decoded successfully: one RGB background and 42 RGBA button textures. Runtime behavior, scaling and resource selection in OpenMW still require in-game testing.
+
+## License
+
+Original graphical assets are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent the contributors hold the necessary rights. Third-party assets and original Bethesda resources are excluded. See [LICENSE](LICENSE).

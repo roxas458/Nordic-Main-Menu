@@ -1,27 +1,37 @@
 # Nordic Main Menu
 
-A Nordic-inspired main menu texture replacer for The Elder Scrolls III: Morrowind running on OpenMW 0.51.
+Nordic-inspired main menu texture replacer for The Elder Scrolls III: Morrowind, targeting OpenMW 0.51.
 
-**Version:** 0.1.0 — experimental, not yet tested in game.
+**Version:** 0.1.0 (experimental; in-game compatibility not yet verified).
 
 ## Features
 
-- Custom static main menu background.
-- English and Russian button textures with normal, hover and pressed states.
-- Native button placement and behavior.
-- Original music unchanged; no ESP required.
+- 1920 × 1080 static background.
+- English and Russian button textures, including normal, hover and pressed states.
+- Native menu placement and behavior; original music unchanged.
+- No ESP required.
 
 ## Installation
 
-Extract the mod archive. Add the root directory to `openmw.cfg`, followed by either its `en` or `ru` subdirectory, using absolute paths:
+Download the repository using **Code → Download ZIP**, then extract it. Find the directory containing `textures`, `en` and `ru`. Add that directory to your existing `openmw.cfg` after the base game data directories. Add exactly one language directory after it:
 
 ```ini
 data="C:/Mods/Nordic-Main-Menu"
 data="C:/Mods/Nordic-Main-Menu/en"
 ```
 
-If a mod provides `menu_background.bik`, disable that mod's video background to see the static texture. Remove both data entries to uninstall.
+Replace these example paths with your actual absolute paths. For Russian, replace `/en` with `/ru`. Do not enable both language directories. Do not remove the original game data entries.
 
-## Availability
+## Troubleshooting
 
-The texture package is pending upload.
+- Original background still visible: a `menu_background.bik` video can override the static background. Disable the mod supplying that video if applicable; do not delete original game files.
+- Original buttons or wrong language: check directory paths and ordering, and check for conflicting texture replacers loaded later.
+- Button size and layout depend on the native OpenMW interface.
+
+## Uninstall
+
+Remove only the two data entries added for this mod.
+
+## Validation
+
+All 43 DDS textures in the original package decoded successfully: one RGB background and 42 RGBA button textures. Runtime behavior, scaling and resource selection in OpenMW still require in-game testing.
